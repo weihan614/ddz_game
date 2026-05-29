@@ -1,0 +1,13 @@
+{
+  "name": "ddz-card-rule",
+  "version": "1.0.0",
+  "description": "斗地主牌型校验与比较类",
+  "main": "CardRuleManager.ts",
+  "scripts": {
+    "test": "ts-node test-card-rule.ts"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}
